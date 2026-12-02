@@ -5,6 +5,9 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
+  - enabled: 1
+    path: Assets/Progetto/Progetto.unity
+    guid: eac557614ca250b42bef8c2489a16504
   - enabled: 0
     path: Assets/Scenes/Sandbox.unity
     guid: 80762733b233c704abb313321879d19a
