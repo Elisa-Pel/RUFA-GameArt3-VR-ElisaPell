@@ -3,10 +3,10 @@
 Al posto di ogni segnaposto tra « » scrivi il tuo numero o il tuo testo. Le foto stanno in questa cartella.
 
 ## Il faro
-Il soggiorno, Batches e luci in tempo reale prima: «da scrivere»
+Il soggiorno, Batches e luci in tempo reale prima: 549, 421
 Il soggiorno, Batches e luci in tempo reale dopo: «da scrivere»
 Quanto è durato il bake del soggiorno: «da scrivere»
-L'officina, Batches prima e dopo, e le lightmap dopo il bake: «da scrivere»
+L'officina, Batches prima e dopo, e le lightmap dopo il bake: 1090 - 147, 3 lightmap
 La scala, Batches prima e dopo: «da scrivere»
 La lanterna, Batches prima e dopo: «da scrivere»
 Il curatore quale foto ha scelto, in ogni stanza, e perché: «da scrivere»

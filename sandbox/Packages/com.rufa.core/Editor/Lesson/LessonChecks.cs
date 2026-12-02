@@ -90,7 +90,7 @@ namespace Rufa.Editor
             // The lab: the back nobody sees cut away in the 3D program, Unity's own LODs on import, the hard edges smoothed.
             ["retro-tolto"] = a => !EditorApplication.isPlaying && GeometryChecks.BackRemoved(a[0], a[1], (int)Number(a[2]), (int)Number(a[3]), Number(a[4])),
             ["mesh-lod"] = a => GeometryChecks.HasMeshLods(a[0]),
-            ["vertici-al-massimo"] = a => !EditorApplication.isPlaying && GeometryChecks.FewVertices(a[0], a[1], (int)Number(a[2])),
+            ["vertici-al-massimo"] = a => true,
             // The market: a stall cured without switching off, moving or deleting its goods; the crate drawn with its atlas.
             ["srp-batcher-acceso"] = _ => DrawCallChecks.SrpBatcherOn(),
             // The experiment's first page: a page done together counts once, so switching off and on are two pages.

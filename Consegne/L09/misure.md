@@ -4,8 +4,8 @@ Al posto di ogni segnaposto tra « » scrivi il tuo numero o il tuo testo. Le fo
 
 ## Il vicolo
 Il conto a mano della texture del topo: «da scrivere»
-L'ingresso, la memoria delle texture sul visore prima: «da scrivere»
-L'ingresso, la memoria delle texture sul visore dopo: «da scrivere»
+L'ingresso, la memoria delle texture sul visore prima: 883,2 MB
+L'ingresso, la memoria delle texture sul visore dopo: 46,8 mb
 Le saracinesche, la memoria prima e dopo: «da scrivere»
 Il cancello, la memoria prima e dopo: «da scrivere»
 La scala antincendio, la memoria prima e dopo: «da scrivere»
